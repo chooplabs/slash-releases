@@ -4636,5 +4636,48 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.94.0/Slash-1.94.0.dmg" length="36990876" type="application/octet-stream" sparkle:edSignature="TQcSW7bCLiNukPyyi1kuDk19q2PBXePK3xpYMdDEiNPBbgK1VB+hHvIxPq82MXWW5FITfR2KpK69r1O3pQcPAA==" />
     </item>
+    <item>
+      <title>Version 1.95.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.95.0</link>
+      <sparkle:version>174</sparkle:version>
+      <sparkle:shortVersionString>1.95.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>170</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>174</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Open a note in its own window.</strong> Double-click a note in the Library, or choose Open in new window from its ⋯ menu, and the note opens alone, with nothing but its writing. Click the window's green button or press ⌃⌘F to put just that note in full screen. Opening the same note again brings its window forward.</li>
+          <li><strong>Delete your Slash account.</strong> Settings ▸ Account ▸ Delete account deletes your account and its synced library after you type DELETE. A Pro subscription is cancelled first. Choose whether to keep your Slash data on this Mac or erase it. You can also delete your account at slashcommand.app/delete-account.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>#tags you type in the Slash Bar become real tags.</strong> A <code>#tag</code> in what you save now goes to the item's tags in Properties instead of staying in its text. Undo after saving into an existing note takes those tags back too.</li>
+          <li><strong>Links get the right label.</strong> Slash no longer guesses that a long page is an article. A link is labelled an article, product or video when the page declares it, or when it's from a site Slash knows, like YouTube, so a small shop's page no longer shows as an Article. Links you've already saved keep their label.</li>
+          <li><strong>Settings follow you with encrypted sync.</strong> With encrypted sync on, settings like expansion mode, appearance, AI model, dictation and My words now travel between your Macs through it, merged setting by setting.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>A link shows once.</strong> A saved link's address appears only in the link line under its title, not a second time as a card in the note, unless it's a post.</li>
+          <li><strong>Adding a picture right after tapping another keeps both.</strong> The new picture goes after the one you tapped instead of breaking it.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.95.0/Slash-1.95.0.dmg" length="37280473" type="application/octet-stream" sparkle:edSignature="hPLZpNbSRcxcqyrhPW8m1WaX4K5EdOEfWwY95CZR76xKzoCzMN9CGlbZKFTs9rBd9m2Gcfxgjfi0TmituznEAw==" />
+    </item>
   </channel>
 </rss>
