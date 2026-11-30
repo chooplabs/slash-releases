@@ -4679,5 +4679,53 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.95.0/Slash-1.95.0.dmg" length="37280473" type="application/octet-stream" sparkle:edSignature="hPLZpNbSRcxcqyrhPW8m1WaX4K5EdOEfWwY95CZR76xKzoCzMN9CGlbZKFTs9rBd9m2Gcfxgjfi0TmituznEAw==" />
     </item>
+    <item>
+      <title>Version 1.96.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.96.0</link>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>1.96.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>170</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>175</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Tags can include emoji.</strong> Use emoji in a note’s tags on Mac and Android, alongside letters and numbers.</li>
+          <li><strong>Pick a highlight colour as you type.</strong> Start a highlight with <code>==</code> in a note and choose Yellow, Red, Orange, Green, Blue or Purple from the suggestions. Return, Tab or a click picks; Escape leaves a plain highlight.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>The Slash Bar follows your appearance.</strong> Light mode now has a white Slash Bar, with the input aligned in its strip.</li>
+          <li><strong>A familiar Slash Bar shortcut.</strong> New Mac installs use ⌘/ where the keyboard layout supports it. Existing shortcuts stay as set.</li>
+          <li><strong>Pasted notes keep their formatting.</strong> Lists, tables, code blocks, task boxes and web pictures keep their structure when you paste from other apps. Press ⇧⌘V to paste plain text.</li>
+          <li><strong>Markdown works around a selection.</strong> Typing formatting markers wraps selected text. Return on an empty quote line ends the quote, and Tab in a code block indents at the caret.</li>
+          <li><strong>Familiar note shortcuts.</strong> ⌘K opens Link, ⌘L ticks or unticks a task, and ⇧⌘L toggles its checklist box. Use ⇧⌘7 and ⇧⌘9 for bullet and numbered lists. ⌘/ opens the Slash Bar.</li>
+          <li><strong>Blank lines keep their height.</strong> Empty lines in notes now take a full line, so moving the caret onto one doesn't push the writing below it down.</li>
+          <li><strong>Sync has one home.</strong> Encrypted sync in Settings ▸ Sync is now the only sync. The old Sync details row and notices are gone; your saved work stays on this Mac.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Titles and dates save across note windows.</strong> A title commits when you close its window or switch windows, and a due-date picker belongs to the window you opened it in.</li>
+          <li><strong>A Dock click brings back the Library.</strong> Clicking Slash in the Dock opens the Library even when a separate note window is still open.</li>
+          <li><strong>Mac notes follow your typing settings.</strong> Autocorrect, text replacements and automatic capitals follow System Settings. Smart quotes, smart dashes and inline completion stay off to protect Markdown syntax.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.96.0/Slash-1.96.0.dmg" length="36214540" type="application/octet-stream" sparkle:edSignature="TOEDVvK5pWIFlw/p7VeZOiZQgo3XFzp7Pr2PD7Q+jL/RirFztvKIBSQg5ZaQ3P410tSeeXQfux8uZPiBmEldBg==" />
+    </item>
   </channel>
 </rss>
