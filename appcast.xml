@@ -4727,5 +4727,41 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.96.0/Slash-1.96.0.dmg" length="36214540" type="application/octet-stream" sparkle:edSignature="TOEDVvK5pWIFlw/p7VeZOiZQgo3XFzp7Pr2PD7Q+jL/RirFztvKIBSQg5ZaQ3P410tSeeXQfux8uZPiBmEldBg==" />
     </item>
+    <item>
+      <title>Version 1.97.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.97.0</link>
+      <sparkle:version>176</sparkle:version>
+      <sparkle:shortVersionString>1.97.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>170</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>176</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>Improvements</h4>
+          <ul>
+          <li><strong>Sign up and sign in each have their own screen.</strong> When the Terms change, Slash asks you to review and accept them. Open About Slash to find open-source acknowledgements.</li>
+          <li><strong>PDFs are easier to read and open.</strong> The Library shows a larger preview with a page counter and separate Open and Download buttons. Double-click the preview to open the PDF in its default app. If the preview is unavailable, extracted text still appears when available.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Features stay available after retired sync is removed.</strong> Slash continues to read the other feature settings when the server leaves out the retired Sync and Android setting.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.97.0/Slash-1.97.0.dmg" length="36148459" type="application/octet-stream" sparkle:edSignature="3EHbHxhOg3n/e8NqHFii7vrQnxjMC6+MB3JcHv423WIw+Nx+wPWTWq8q1wWdXtEBTgM4oGYl9yWh/C+5fMHcBw==" />
+    </item>
   </channel>
 </rss>
