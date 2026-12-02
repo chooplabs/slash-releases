@@ -4763,5 +4763,54 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.97.0/Slash-1.97.0.dmg" length="36148459" type="application/octet-stream" sparkle:edSignature="3EHbHxhOg3n/e8NqHFii7vrQnxjMC6+MB3JcHv423WIw+Nx+wPWTWq8q1wWdXtEBTgM4oGYl9yWh/C+5fMHcBw==" />
     </item>
+    <item>
+      <title>Version 1.98.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.98.0</link>
+      <sparkle:version>177</sparkle:version>
+      <sparkle:shortVersionString>1.98.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>170</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>177</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Ask about a file you drop on the Slash Bar.</strong> Drop a file on the bar to save it, summarize it or ask a question about it. The bar shows the file as a chip in the input while you type.</li>
+          <li><strong>Ask and Chat can read your saved files.</strong> Name a saved file in your question, have it open, or follow up on an answer that used it, and Ask reads the file's text instead of asking you to upload it. For a one-word file name, type it with its extension or in quotes, like <code>budget.xlsx</code> or <code>"budget"</code>.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>Slash Cloud takes dictations up to 20 minutes.</strong> Long dictations no longer stop at about 2 minutes. Slash sends the audio in pieces while you talk, so the text arrives soon after you stop.</li>
+          <li><strong>Pictures get real titles.</strong> A saved picture takes its title from the text in it, or reads "Photo · Dec 1, 2:14 PM" when it has none, instead of "Image".</li>
+          <li><strong>Saved articles are searchable on your phone.</strong> The Mac sends a saved article's text with it, so the Android app finds it by the words in the article.</li>
+          <li><strong>Opening the Library brings back the window you have.</strong> ⌘L from the Slash Bar, search and clipboard results, Edit command and Open Library in the menu bar bring the open Library forward instead of opening a second one.</li>
+          <li><strong>A command with nowhere to paste opens in the Library.</strong> Picking a command in the Slash Bar when the app behind it has no text field opens the command instead of doing nothing.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>A saved file's title, tags and pin reach your other devices.</strong> Renaming, tagging or pinning a saved file on one device now shows on your other Mac and your phone.</li>
+          <li><strong>Slash Cloud keeps repeated sentences.</strong> Dictations sent to Slash Cloud in one go no longer drop a sentence you said twice.</li>
+          <li><strong>The / menu shows in full on a file's page.</strong> The slash, link and tag menus in a saved file's notes are no longer cut off.</li>
+          <li><strong>⌘L keeps your unsaved thought.</strong> Moving from the Slash Bar to the Library with ⌘L keeps what you had typed in the bar.</li>
+          <li><strong>Esc clears a Library selection first.</strong> With several items selected, Esc ends the selection instead of closing the window.</li>
+          <li><strong>⇧⌘Z redoes a task change.</strong> After undoing a change to a task, Redo puts it back.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.98.0/Slash-1.98.0.dmg" length="36255819" type="application/octet-stream" sparkle:edSignature="Wubv9WsQGNsB2AjiwF50KQ9Og34s9waVRo0bz0+GZBNlgDZAYUXVIBPwkR9xyCFC6/iHZcqzzwtP7qy0l/zmBA==" />
+    </item>
   </channel>
 </rss>
