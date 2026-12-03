@@ -4812,5 +4812,54 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.98.0/Slash-1.98.0.dmg" length="36255819" type="application/octet-stream" sparkle:edSignature="Wubv9WsQGNsB2AjiwF50KQ9Og34s9waVRo0bz0+GZBNlgDZAYUXVIBPwkR9xyCFC6/iHZcqzzwtP7qy0l/zmBA==" />
     </item>
+    <item>
+      <title>Version 1.99.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.99.0</link>
+      <sparkle:version>178</sparkle:version>
+      <sparkle:shortVersionString>1.99.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>170</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>178</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Folders sync between Mac and Android.</strong> Your folder structure and the items you put in it follow you between devices. Subfolders inside a Mac-only folder stay on the Mac.</li>
+          <li><strong>Connect AI apps to your notes.</strong> Sign in and approve the connection on the Mac. Your agent settings sync across signed-in Macs.</li>
+          <li><strong>Follow note links in the same window on Mac.</strong> Back and Forward return you to the notes you visited.</li>
+          <li><strong>Recover earlier note text on Android.</strong> Open version history to review and restore an earlier version.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>Undo a move to a folder on Mac or Android.</strong> You can return moved items to where they were.</li>
+          <li><strong>See a task date before accepting it.</strong> Mac and Android preview dates you type into task titles.</li>
+          <li><strong>Complete several tasks at once on Mac.</strong> Select the tasks and mark them complete together.</li>
+          <li><strong>Filter Android Library search by item type.</strong> Narrow your results when you know what kind of item you want.</li>
+          <li><strong>Read a deleted note before restoring it on Android.</strong> Recently Deleted now lets you preview the note.</li>
+          <li><strong>Slash Cloud dictation starts sending audio while you speak on Android.</strong> This reduces how much audio needs to be uploaded after you stop.</li>
+          <li><strong>See what will be deleted before confirming.</strong> On Mac and Android, deleting a folder also deletes its contents after you confirm.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Cleared notes stay empty on Android.</strong> Removing all the text from a saved note now persists.</li>
+          <li><strong>Search and pickers stay open on Android.</strong> Screen changes preserve your place.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.99.0/Slash-1.99.0.dmg" length="36633011" type="application/octet-stream" sparkle:edSignature="T4ADShgp7Nr19Y3WNFiHccyxirJOS3oySvLYdW3BktseOrum7CIKKoltaD4o+uDDd2Q/OvZVKUlm35h76A0DCA==" />
+    </item>
   </channel>
 </rss>
