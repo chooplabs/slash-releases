@@ -4861,5 +4861,51 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.99.0/Slash-1.99.0.dmg" length="36633011" type="application/octet-stream" sparkle:edSignature="T4ADShgp7Nr19Y3WNFiHccyxirJOS3oySvLYdW3BktseOrum7CIKKoltaD4o+uDDd2Q/OvZVKUlm35h76A0DCA==" />
     </item>
+    <item>
+      <title>Version 1.100.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.100.0</link>
+      <sparkle:version>179</sparkle:version>
+      <sparkle:shortVersionString>1.100.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>170</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>179</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>See more items at once with Compact view.</strong> Choose Compact from the View menu beside Sort for one line per item, with a task's due date and the time it was saved on the right. Each list remembers its view, and the Android app has it too.</li>
+          <li><strong>See what every agent did in one Activity list.</strong> Settings ▸ Agents now lists changes made by cloud agents as well as agents on this Mac, shows 25 more rows at a time, and lets you clear the activity.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>Search finds the words in pictures and files from your other devices.</strong> A picture or PDF saved on your phone or another Mac is read on this Mac when it arrives, so searching for its words finds it.</li>
+          <li><strong>Long Slash Cloud dictations get more time to finish.</strong> Recordings over 20 seconds no longer give up early when the transcription service is slow.</li>
+          <li><strong>Cloud agents show their own name.</strong> In Settings ▸ Agents, an agent Slash doesn't already know appears under the name it gave when it connected, with its address beside it.</li>
+          <li><strong>One "Search all items" when nothing matches.</strong> A list search with no results offers a single button to search everything, and groups stay open while you search.</li>
+          <li><strong>Delete and clear buttons in Settings look like buttons.</strong> Red actions such as Sign out and Clear history now have a button shape.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>A file you added words to on another device becomes a note.</strong> Typing on a saved PDF or picture on your phone no longer leaves the Mac and phone sending it back and forth, and the original file stays intact.</li>
+          <li><strong>Find works from a note window's title.</strong> ⌘F and View ▸ Find open the search bar even when the title has focus.</li>
+          <li><strong>Saving some article links no longer crashes Slash.</strong> Pages with an unusual paragraph opening are read normally.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.100.0/Slash-1.100.0.dmg" length="36747442" type="application/octet-stream" sparkle:edSignature="O6d6IzGW0S3+BDew91jTbGHD/Z0wqBQkxVuaoBnBW14Ss4+x4ca2QqZloq8mBwl9rnv0prt2hXCWhtadBKqYDw==" />
+    </item>
   </channel>
 </rss>
