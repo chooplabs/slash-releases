@@ -4907,5 +4907,59 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.100.0/Slash-1.100.0.dmg" length="36747442" type="application/octet-stream" sparkle:edSignature="O6d6IzGW0S3+BDew91jTbGHD/Z0wqBQkxVuaoBnBW14Ss4+x4ca2QqZloq8mBwl9rnv0prt2hXCWhtadBKqYDw==" />
     </item>
+    <item>
+      <title>Version 1.101.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.101.0</link>
+      <sparkle:version>180</sparkle:version>
+      <sparkle:shortVersionString>1.101.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>170</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>180</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Folder layouts follow you to your phone.</strong> A folder's sections, its sort and the order you arranged its items in now sync to the Android app, which can sort by the same choices. Arranging still happens on the Mac.</li>
+          <li><strong>A friendlier first-run setup.</strong> Setup now walks through allowing access, trying a command in a practice box, making your own, saving a first thought from the Slash Bar and trying dictation, where you can download Apple's or Parakeet's speech model. Explore Slash opens on All features.</li>
+          <li><strong>Gallery cards show task details.</strong> A task card has its tick box, its due date (click it to change the date) and its pin and star, like List and Compact rows.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>Back returns you to where you were.</strong> Going back to Tasks, Notes or All Items keeps your place in the list instead of jumping to the top.</li>
+          <li><strong>Double-click opens a note in its own window from Compact and Gallery,</strong> as it already did in List.</li>
+          <li><strong>List rows lead with the folder, and saved files show their type and size.</strong> A row reads "Portugal · en.wikipedia.org · now" or "PDF · 13 KB · 2m". In Compact, a task's due date lines up with the other rows' times. "Unfiled" no longer appears under rows, cards or Chat sources.</li>
+          <li><strong>AI commands keep your formatting.</strong> Links, lists and code you selected stay in the result instead of being stripped. /reply sticks to the facts in the message and quietly tries again if it invents a time or date.</li>
+          <li><strong>Better starter commands.</strong> /reply, /actions and /fix have clearer instructions: /actions lines start with a verb, and /fix keeps every sentence, even one that reads like an instruction. This applies to new installs and to starter commands you restore.</li>
+          <li><strong>Dictation fixes more of your own words.</strong> When Slash Cloud hears one of your My words as several pieces ("Motor Co", "WQ web view"), the cleanup that joins them back ("Motorco", "WKWebView") is kept.</li>
+          <li><strong>Less waiting on big libraries while syncing.</strong> Sync does far less work for each item, which should cut the pauses after opening Tasks, a note or search in a library with many deleted items. A short pause after opening Tasks can still happen on very large libraries.</li>
+          <li><strong>Clearer sign-in.</strong> The buttons say "Send code" and "Verify", and "Resend code" waits until a new code can actually be sent instead of failing.</li>
+          <li><strong>Settings ▸ Agents is simpler.</strong> "Connect an Agent on This Mac" and "Allow unpaired apps" are gone: agents on this Mac connect through the same address as cloud agents, and apps that aren't connected can't read your notes. A cloud agent whose name imitates Claude, ChatGPT or Grok shows its address instead.</li>
+          <li><strong>Pop-ups use Slash's colour.</strong> Confirmation buttons are no longer the Mac's blue, and Sign out's confirmation is a plain button since signing out keeps everything.</li>
+          <li><strong>Up-to-date model suggestions for your own AI key.</strong> The model list suggests gpt-6.2-sol and gemini-4-carbon, and drops gemini-4-argon, which Google is retiring.</li>
+          <li><strong>Private evaluation sharing covers dictation only.</strong> AI commands no longer send their text for evaluation, and the samples stored earlier have been deleted.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Locking Slash during a sync no longer empties Recently Deleted elsewhere.</strong> A note deleted on this Mac could be permanently erased from your other devices' Recently Deleted if App Lock closed the library mid-sync.</li>
+          <li><strong>A library file that can't be read for a moment no longer looks empty.</strong> Slash waits and reads it again instead of starting over with an empty library.</li>
+          <li><strong>Show largest files uses the Library window you already have open</strong> instead of opening another one.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.101.0/Slash-1.101.0.dmg" length="36960268" type="application/octet-stream" sparkle:edSignature="saNKDlbzsMcbqmrX4q//7jp6tZEF4KI0nZT3P0kItgVC/JUVrywDp1qI4Xm1UPU54Wntg18Wnbf5V5HfA01CDQ==" />
+    </item>
   </channel>
 </rss>
