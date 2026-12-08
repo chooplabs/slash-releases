@@ -4961,5 +4961,53 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.101.0/Slash-1.101.0.dmg" length="36960268" type="application/octet-stream" sparkle:edSignature="saNKDlbzsMcbqmrX4q//7jp6tZEF4KI0nZT3P0kItgVC/JUVrywDp1qI4Xm1UPU54Wntg18Wnbf5V5HfA01CDQ==" />
     </item>
+    <item>
+      <title>Version 1.102.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.102.0</link>
+      <sparkle:version>181</sparkle:version>
+      <sparkle:shortVersionString>1.102.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>181</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>181</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Run an AI command on a YouTube video.</strong> Use an answer command from the Slash Bar or from a saved YouTube link. Times in the answer link to that moment in the video.</li>
+          <li><strong>Give AI commands more to read.</strong> Choose Clipboard or Screen in the command editor. Clipboard commands can read the words in a copied picture.</li>
+          <li><strong>Choose where a voice command's result goes.</strong> Save it as a new note, add it to a note you pick, or review it and insert it where your cursor was.</li>
+          <li><strong>Draft replies and emails with context from your notes.</strong> /reply and /email look for related notes. The Slash Bar and the note's AI panel show which notes they used and let you open them.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>See what an AI command is doing.</strong> While you wait, Slash shows steps such as reading a page or finding related notes. When a voice command saves a note, choose Open to see it.</li>
+          <li><strong>Summaries adapt to the material.</strong> Short sources get a short answer. Longer ones can get sections and takeaways.</li>
+          <li><strong>AI commands use your spellings.</strong> Commands that work with text can use your My Words list to keep the names and terms you've added.</li>
+          <li><strong>Find the AI model picker in the same place.</strong> Commands, Ask and dictation cleanup use the same picker, and the option that follows your settings is called “Same as Settings.”</li>
+          <li><strong>On switches are easier to spot in dark mode.</strong> Their tracks are now light grey.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Parakeet and Whisper can dictate with just Microphone access.</strong> Slash asks for Speech Recognition only when it uses Apple's speech engine, including as the on-device fallback. If a grant is missing, the setup button opens the corresponding System Settings list.</li>
+          <li><strong>Notes purged on another device stay deleted.</strong> A matching local copy on a device joining sync moves to Recently Deleted instead of bringing the note back across devices.</li>
+          <li><strong>VoiceOver identifies untitled sources in the Slash Bar.</strong> Their buttons are announced as “Open source: Untitled.”</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.102.0/Slash-1.102.0.dmg" length="37598456" type="application/octet-stream" sparkle:edSignature="eKWsEHt85MH1l9p129bNv42c6moPjaoPvbzq4m0eO7q7QoDj8OBj5NDDcQukI//iUxAD4Zg6h0ZJFKNoTmIGAA==" />
+    </item>
   </channel>
 </rss>
