@@ -5009,5 +5009,43 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.102.0/Slash-1.102.0.dmg" length="37598456" type="application/octet-stream" sparkle:edSignature="eKWsEHt85MH1l9p129bNv42c6moPjaoPvbzq4m0eO7q7QoDj8OBj5NDDcQukI//iUxAD4Zg6h0ZJFKNoTmIGAA==" />
     </item>
+    <item>
+      <title>Version 1.103.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.103.0</link>
+      <sparkle:version>182</sparkle:version>
+      <sparkle:shortVersionString>1.103.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>181</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>182</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Save a quick voice note with /voicenote.</strong> It records your words and saves them as a note, without an AI summary.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>/ramble is its own command again.</strong> It shows as Ramble, runs its AI prompt on what you said and puts the result at the top of the note, with no Summary heading.</li>
+          <li><strong>Transcripts fold out of the way.</strong> A note's transcript and screen text sit under one quiet line, such as "Transcript · 120 words". Click it to open or close them.</li>
+          <li><strong>Signing up is clearer.</strong> "Resend code" counts down until you can ask for a new code, and "New code sent." confirms it went. An email with no account suggests signing up instead, and messages about finishing sign-in use plain words, such as "Use Touch ID or your Mac password to finish setting up."</li>
+          <li><strong>Clearer full sync storage.</strong> When sync storage is full, Settings ▸ Sync and the Library say so in plain words. Show largest files also lists pictures and files in Recently Deleted, with a button to empty it, and items waiting for room read "Not synced (storage full)".</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.103.0/Slash-1.103.0.dmg" length="37570221" type="application/octet-stream" sparkle:edSignature="8FVfXV8UCmOz276APGoFDFXdRnShG184eWCL69MSosyygsJgSi8UftODJ5cRE6WkyT005hXf0HD1n2iDlWdNCQ==" />
+    </item>
   </channel>
 </rss>
