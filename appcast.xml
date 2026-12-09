@@ -5047,5 +5047,45 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.103.0/Slash-1.103.0.dmg" length="37570221" type="application/octet-stream" sparkle:edSignature="8FVfXV8UCmOz276APGoFDFXdRnShG184eWCL69MSosyygsJgSi8UftODJ5cRE6WkyT005hXf0HD1n2iDlWdNCQ==" />
     </item>
+    <item>
+      <title>Version 1.104.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.104.0</link>
+      <sparkle:version>183</sparkle:version>
+      <sparkle:shortVersionString>1.104.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>181</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>183</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Anyone can sign up.</strong> There's no waitlist any more: enter your email, type the code and you're in. The waitlist screen and the Library's Invite row are gone.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>Updated Terms of Service.</strong> Slash asks you once to agree to the updated Terms.</li>
+          <li><strong>A clear message for throwaway email addresses.</strong> If an address is blocked as throwaway, Slash explains why under the email field and keeps what you typed.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Files too big to sync no longer get stuck.</strong> When sync storage is full, a file over the size limit still lets your other devices know it exists instead of waiting for space, and an older copy of a file that grew past the limit on another device no longer uploads again.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.104.0/Slash-1.104.0.dmg" length="37562026" type="application/octet-stream" sparkle:edSignature="3U7vL78/uPmJBfOmtKwgfmAsLk0HxjrE/YMFaHiQ9VkA9DE6OPsppyQPGW2xNjH9VD29J1eZPNRnntnapwMfAw==" />
+    </item>
   </channel>
 </rss>
