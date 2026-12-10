@@ -5087,5 +5087,41 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.104.0/Slash-1.104.0.dmg" length="37562026" type="application/octet-stream" sparkle:edSignature="3U7vL78/uPmJBfOmtKwgfmAsLk0HxjrE/YMFaHiQ9VkA9DE6OPsppyQPGW2xNjH9VD29J1eZPNRnntnapwMfAw==" />
     </item>
+    <item>
+      <title>Version 1.105.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.105.0</link>
+      <sparkle:version>184</sparkle:version>
+      <sparkle:shortVersionString>1.105.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>181</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>184</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Dictate right in the Slash Bar.</strong> Click the mic beside + and talk. A slim strip shows that Slash is listening and for how long. Stop or Return puts your cleaned-up words at the cursor, and × or Esc cancels without closing the bar.</li>
+          <li><strong>Keep going after a voice note.</strong> When a voice note finishes, its card offers Turn into task and, if you have AI commands, Run command. A voice AI command such as /ramble adds its summary at the top of the note, and a command such as /fix shows its answer with Add to note.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>Voice notes are easier to start.</strong> The Slash Bar's + menu calls it Voice note, and the Library's New menu has New voice note.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.105.0/Slash-1.105.0.dmg" length="38148818" type="application/octet-stream" sparkle:edSignature="HO8iwhBXDayxC9KPvFOQ1FEhiGbow8aYXZE0lDu49XutkjZB3X3aCT1s0jfWlAYGeJNQi1rudLQC/NbIqpV/BA==" />
+    </item>
   </channel>
 </rss>
