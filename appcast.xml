@@ -5123,5 +5123,45 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.105.0/Slash-1.105.0.dmg" length="38148818" type="application/octet-stream" sparkle:edSignature="HO8iwhBXDayxC9KPvFOQ1FEhiGbow8aYXZE0lDu49XutkjZB3X3aCT1s0jfWlAYGeJNQi1rudLQC/NbIqpV/BA==" />
     </item>
+    <item>
+      <title>Version 1.106.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v1.106.0</link>
+      <sparkle:version>185</sparkle:version>
+      <sparkle:shortVersionString>1.106.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>181</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>185</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Connect ChatGPT, Claude or Grok to your notes.</strong> Copy the address in Settings ▸ Agents and paste it into the AI app as a connector. Enter the code Slash emails you, then click Allow on your Mac. The app can then work with your synced notes and tasks, even while your Mac is off. Needs sync on.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>Agents can add and edit notes without asking each time.</strong> If you haven't used agents before, Create and edit in Settings ▸ Agents now starts on Allow. If you've used agents before, your settings stay as they are. Delete and Commands still ask first.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Link previews no longer spin forever.</strong> "Getting page preview…" and the loading shimmer show only while Slash is fetching the page, not while it's waiting to try again.</li>
+          <li><strong>Links saved on your other devices get their preview straight away.</strong> A link that arrives through sync is filled in as soon as it lands, instead of waiting until you next open or unlock Slash.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.106.0/Slash-1.106.0.dmg" length="38161766" type="application/octet-stream" sparkle:edSignature="F1qcc4QW54SeZAOs6zbKqVfWGB9H8oYm0Atg8KDoSiBgHIBtRYTJoB47uedJmlN6VBfrdtEeU/rO8Dl7SqzdDQ==" />
+    </item>
   </channel>
 </rss>
