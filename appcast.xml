@@ -5163,5 +5163,42 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v1.106.0/Slash-1.106.0.dmg" length="38161766" type="application/octet-stream" sparkle:edSignature="F1qcc4QW54SeZAOs6zbKqVfWGB9H8oYm0Atg8KDoSiBgHIBtRYTJoB47uedJmlN6VBfrdtEeU/rO8Dl7SqzdDQ==" />
     </item>
+    <item>
+      <title>Version 2.0.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v2.0.0</link>
+      <sparkle:version>186</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumAutoupdateVersion>181</sparkle:minimumAutoupdateVersion>
+      <sparkle:ignoreSkippedUpgradesBelowVersion>186</sparkle:ignoreSkippedUpgradesBelowVersion>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>See what needs your attention in Today.</strong> Open Today in the Library sidebar to see overdue tasks, tasks due today, and items you saved today. Reschedule overdue tasks from the list. Tasks you start here are due today unless you choose another date. The Dock icon shows how many tasks are due or overdue, and you can turn off the badge in Settings ▸ General.</li>
+          <li><strong>Choose when to save a page screenshot or article.</strong> Save a link as usual, or choose Save with screenshot or Save with article in the Slash Bar. You can also add either to a link you’ve already saved.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>Link saves skip the automatic screenshot.</strong> Saving a link or choosing Refresh card no longer takes a page screenshot. After sync, Slash checks newly arrived links for unfinished previews.</li>
+          <li><strong>See when you’ve reached your Slash AI limit.</strong> When supported AI actions reach your plan’s existing limit, Slash explains why the request stopped. You can add your own API key in Settings or try again later.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.0.0/Slash-2.0.0.dmg" length="38351159" type="application/octet-stream" sparkle:edSignature="ci/Z/9PPoOhTxQqFNR2kAMlegreQs6GUD8jyYEphkN3WEIhcSQG1GEV0qQpVpOnVuVV7J9/gXm6iOhGlJN5YCw==" />
+    </item>
   </channel>
 </rss>
