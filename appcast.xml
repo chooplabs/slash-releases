@@ -5231,5 +5231,39 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.1.0/Slash-2.1.0.dmg" length="38836279" type="application/octet-stream" sparkle:edSignature="JqlLtKR3x7JDxnOcjyekBglZzay1/wwlWttWRgFuaSlqvHSJWqbOyJJ3CUDIlH/h4wVqjW5nRSeiy/8zk80iAA==" />
     </item>
+    <item>
+      <title>Version 2.2.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v2.2.0</link>
+      <sparkle:version>188</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Choose where Slash opens.</strong> Pick All Items, Today, Notes, Tasks, Commands, or Last viewed under Start on in Settings ▸ General. Slash opens there when you launch the app while keeping your current view when you return from the Dock.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>First-run tips stay with you in the Library.</strong> After first-run setup, the Library keeps one dismissible tip for your chosen path until you finish or dismiss it, and the sidebar field shows your active Slash Bar shortcut.</li>
+          <li><strong>Cleaner Chat prompts and clearer History empty states.</strong> Chat offers compact, everyday starter prompt pills. When Clipboard history is off, History says so with an Open Settings button, and empty Dictations shows your dictation shortcut when dictation is on.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.2.0/Slash-2.2.0.dmg" length="39005098" type="application/octet-stream" sparkle:edSignature="SPSGDq1Bl+E8+2ZEbvQcw8I8IuoZJc3ulKmZFOSHJeRSv8T0ekN2mCsCsuCV/pq9yDRNK9O/oGHV2kpMbA1kCQ==" />
+    </item>
   </channel>
 </rss>
