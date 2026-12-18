@@ -5265,5 +5265,48 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.2.0/Slash-2.2.0.dmg" length="39005098" type="application/octet-stream" sparkle:edSignature="SPSGDq1Bl+E8+2ZEbvQcw8I8IuoZJc3ulKmZFOSHJeRSv8T0ekN2mCsCsuCV/pq9yDRNK9O/oGHV2kpMbA1kCQ==" />
     </item>
+    <item>
+      <title>Version 2.3.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v2.3.0</link>
+      <sparkle:version>189</sparkle:version>
+      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Tell Slash what to do with your voice.</strong> Hold Fn + Control, say what you want, and let go. With text selected, Slash shows the edit for you to apply. Ask a question to get an answer from your notes, or say anything else to get a draft to insert. Or begin any dictation with “Hey Slash” to do the same. Change the shortcut in Settings ▸ Shortcuts.</li>
+          <li><strong>Add to a note from the Slash Bar.</strong> Type /append, pick a note, and what you type next is added to it.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>Shape an AI command by testing it.</strong> Edit a command’s instructions and press Test to see the reply right there, next to the previous one. When a command uses your notes and tasks, you choose which ones it sees before anything is sent.</li>
+          <li><strong>A shorter first-run setup.</strong> Setup is now four steps: allow access, try a command, try dictation and save a thought. New libraries start with two short guides and nine starter commands, including /email with your own address. Existing libraries don’t change.</li>
+          <li><strong>Esc keeps your words while dictation is tidied up.</strong> When cleanup runs as its own step (with your own AI key or on your Mac), pressing Esc during it types your words as you said them instead of dropping them.</li>
+          <li><strong>Clearer agent setup.</strong> Settings ▸ Agents explains that sync needs to be on and where to paste the address.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Synced files keep their contents.</strong> A file renamed while sync retries, or moved while another device changes it, no longer loses its newer contents, and items in a Mac-only folder stay on this Mac.</li>
+          <li><strong>Tasks made by agents are labeled correctly.</strong> New tasks from a cloud agent show as created by that agent in Activity, even after you edit or remove them.</li>
+          <li><strong>No false AI setup warning.</strong> Commands no longer asks you to set up AI when free Slash AI is already available.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.3.0/Slash-2.3.0.dmg" length="39309485" type="application/octet-stream" sparkle:edSignature="E8SGDw9+Q6WQCFGpQl+sjFJSQhRjuAOeSukuo6NCXK43KM3DEonzwzYVyKul/whQrVofT2mRXmwrM5ISqhoKAw==" />
+    </item>
   </channel>
 </rss>
