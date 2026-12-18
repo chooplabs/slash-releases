@@ -5308,5 +5308,45 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.3.0/Slash-2.3.0.dmg" length="39309485" type="application/octet-stream" sparkle:edSignature="E8SGDw9+Q6WQCFGpQl+sjFJSQhRjuAOeSukuo6NCXK43KM3DEonzwzYVyKul/whQrVofT2mRXmwrM5ISqhoKAw==" />
     </item>
+    <item>
+      <title>Version 2.4.0</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v2.4.0</link>
+      <sparkle:version>190</sparkle:version>
+      <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>New</h4>
+          <ul>
+          <li><strong>Pause music automatically while you dictate or record.</strong> Slash now pauses Spotify and Apple Music when you start dictating, a Voice Note, or Ramble, and resumes playback when you stop. Other audio mutes and unmutes automatically. On by default; turn it off in Settings ▸ Dictation.</li>
+          <li><strong>Format and fix dictation with your voice.</strong> Say “new line” or “new paragraph” to break lines, start two or more items with “bullet” or “bullet point” for a bulleted list, or say “scratch that” to replace what you just said (English).</li>
+          <li><strong>Add tasks right at the bottom of a list.</strong> Click <strong>+ Add task</strong> under your open tasks in Tasks, Today, or a folder section to open New task right there.</li>
+          </ul>
+          <h4>Improvements</h4>
+          <ul>
+          <li><strong>Clearer feedback when you check off a task.</strong> Ticking a task in any Library list fills the circle and crosses out the title briefly before removing it, with an Undo toast.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Scrolling to the end of a long Library list with Accessibility no longer crashes.</strong> VoiceOver and assistive tools can now jump to the bottom of Tasks, All Items, and Today safely.</li>
+          <li><strong>Moving through Tasks with the arrow keys should stay responsive.</strong> Rebuilt the Tasks list layout to avoid stalls during rapid up/down navigation (the exact freeze reported on 2.3.0 has not been reproduced on a user library yet).</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.4.0/Slash-2.4.0.dmg" length="39162708" type="application/octet-stream" sparkle:edSignature="kj7oaPsiXx+OCBG5oHcnDOK6pPQYPCQv2Yw2Ii0KrSDtK05AdBiDSgGG7pmcUbZJorX8A+A9aw73Flgi2lCHCA==" />
+    </item>
   </channel>
 </rss>
