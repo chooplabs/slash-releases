@@ -5348,5 +5348,48 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.4.0/Slash-2.4.0.dmg" length="39162708" type="application/octet-stream" sparkle:edSignature="kj7oaPsiXx+OCBG5oHcnDOK6pPQYPCQv2Yw2Ii0KrSDtK05AdBiDSgGG7pmcUbZJorX8A+A9aw73Flgi2lCHCA==" />
     </item>
+    <item>
+      <title>Version 2.4.1</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v2.4.1</link>
+      <sparkle:version>191</sparkle:version>
+      <sparkle:shortVersionString>2.4.1</sparkle:shortVersionString>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>Improvements</h4>
+          <ul>
+          <li><strong>Sync picks up sooner after a connection drops.</strong> While Slash is running, it waits 5 seconds before retrying, then 15 seconds, then 45 seconds before returning to its usual five-minute schedule. You don’t have to edit another note to get it moving.</li>
+          <li><strong>Large libraries get started faster.</strong> Slash can upload several small new notes at once and scans folders of existing Markdown files faster on first import.</li>
+          <li><strong>Find saved articles offline.</strong> If another device has already read an article, you can search its synced excerpt and use it in chat on your Mac even when the page won’t load.</li>
+          <li><strong>Search by the original filename.</strong> You can find a saved file after renaming it. Searches through long untitled notes also respond faster as you type.</li>
+          <li><strong>Slash no longer supports direct agent pairing on the Mac.</strong> Previously paired AI apps stop connecting. To keep using one, connect it as a Cloud agent or give it access to your Slash folder. Direct folder access is outside Slash’s agent permissions and folder exclusions. Existing Cloud agents keep working.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Restoring a backup protects live notes and commands.</strong> Newly imported items in Recently Deleted no longer delete matching live copies on first sync. Resuming an interrupted restore also avoids duplicating files it just wrote.</li>
+          <li><strong>Backups work when a deleted note’s folder is gone.</strong> Previewing a restore with thousands of matching items should also stay responsive. Notes, commands and saved files keep their modification dates on first import.</li>
+          <li><strong>Rapid commands are less likely to disturb your clipboard.</strong> Slash also clears partial triggers when you click or switch apps and checks the destination before pasting pictures and GIFs.</li>
+          <li><strong>Dictation keeps more of what you said.</strong> Spoken corrections respect line breaks, and long dictations get more time for cleanup. A period at the end of a sentence stays put when the next line starts with a dot.</li>
+          <li><strong>Search and chat find better evidence.</strong> Slash does a better job of picking out article text, respecting excluded words and showing the passage behind a citation. The <code>/reply</code> command also checks for AM and PM mix-ups.</li>
+          <li><strong>Voice commands explain when you’ve reached your Slash AI limit.</strong> Instead of a generic error, Slash suggests trying again later or adding your own API key in Settings.</li>
+          <li><strong>An unnecessary warning about deleting commands at startup is gone.</strong> Slash waits for recovery history to open before clearing expired commands.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.4.1/Slash-2.4.1.dmg" length="38727846" type="application/octet-stream" sparkle:edSignature="NRlrszia7OD5nOYO4QnDwXbpRsV0uR1Xt3Vg6sLdIsg32DSa0yI11sUQ+3txJ0mtkZNZwhy22xAvpbhG4HzGDA==" />
+    </item>
   </channel>
 </rss>
