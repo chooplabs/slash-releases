@@ -5391,5 +5391,47 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.4.1/Slash-2.4.1.dmg" length="38727846" type="application/octet-stream" sparkle:edSignature="NRlrszia7OD5nOYO4QnDwXbpRsV0uR1Xt3Vg6sLdIsg32DSa0yI11sUQ+3txJ0mtkZNZwhy22xAvpbhG4HzGDA==" />
     </item>
+    <item>
+      <title>Version 2.4.2</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v2.4.2</link>
+      <sparkle:version>192</sparkle:version>
+      <sparkle:shortVersionString>2.4.2</sparkle:shortVersionString>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>Improvements</h4>
+          <ul>
+          <li><strong>Upload large libraries faster.</strong> When you edit a note, Slash can update its sync record without rewriting the history of your whole library. Sync also does less work in the background when nothing has changed.</li>
+          <li><strong>Before you update, plan to stay on 2.4.2 or later.</strong> The first time Slash saves sync history after the update, it changes how that history is stored on this Mac. If you switch back to an older version, sync on this Mac will stop.</li>
+          <li><strong>Start searching sooner.</strong> Slash opens notes and checks backups at the same time. Your first search takes priority while Slash prepares the rest of the search index.</li>
+          <li><strong>Get replies that sound more like you.</strong> Drafts better preserve your phrasing and distinguish what you agreed to from what someone else suggested. Chat also does a better job of keeping separate projects and speakers straight.</li>
+          <li><strong>Give one command several steps.</strong> If you ask Slash to find open tasks, pick the most urgent one and draft a reminder, it’s more likely to use the task it picked. Slash can also check simple totals against the amounts in selected text.</li>
+          <li><strong>Summaries stick closer to the source.</strong> Slash uses individual sentences from articles and transcripts to help keep summaries from adding explanations the speaker or writer didn’t give.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Quoted searches stick to your words.</strong> Even results matched by meaning must include every phrase in quotes. Searches also handle accented characters and changes of day or time zone more reliably.</li>
+          <li><strong>Dictation keeps short corrections.</strong> Saying “scratch that” after a single word is less likely to drop your request. Slash also avoids adding an extra break when the transcript already starts a new paragraph.</li>
+          <li><strong>Keep links intact when saving text.</strong> Slash handles parentheses in links and picks up page titles it could miss before.</li>
+          <li><strong>Clipboard exclusions work regardless of capitalization.</strong> Slash recognizes excluded apps even when the capitalization of their identifiers differs.</li>
+          <li><strong>Reduce Motion applies in more places.</strong> The clipboard, AI results, GIFs and sync indicator respect your Mac’s setting. VoiceOver also announces a single Library result as “1 item.”</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.4.2/Slash-2.4.2.dmg" length="38708504" type="application/octet-stream" sparkle:edSignature="SgSzAsGEL6WuW2s4oxxVSo+0WzrKgAprnmstRlY0ks8WrT2IP3Aw37+gjI0PCAMRNEhQ0/02m+Bmo9d8kHU/Dg==" />
+    </item>
   </channel>
 </rss>
