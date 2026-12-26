@@ -5433,5 +5433,46 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.4.2/Slash-2.4.2.dmg" length="38708504" type="application/octet-stream" sparkle:edSignature="SgSzAsGEL6WuW2s4oxxVSo+0WzrKgAprnmstRlY0ks8WrT2IP3Aw37+gjI0PCAMRNEhQ0/02m+Bmo9d8kHU/Dg==" />
     </item>
+    <item>
+      <title>Version 2.4.3</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v2.4.3</link>
+      <sparkle:version>193</sparkle:version>
+      <sparkle:shortVersionString>2.4.3</sparkle:shortVersionString>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>Improvements</h4>
+          <ul>
+          <li><strong>Switch between List and Compact faster in a large library.</strong> With an item selected far down a long list, the switch is quicker and the item you selected stays in view.</li>
+          <li><strong>Get more careful answers from AI commands.</strong> Slash is better at following every step of a longer command, telling the latest decision from an older message, and saying when something isn’t known instead of calling it wrong. It also checks common meeting times, deadlines and time ranges in more cases.</li>
+          <li><strong>Send very short requests.</strong> Instructions like “write back” or “too harsh?” are more likely to be read as you meant them. If you haven’t decided something, a reply leaves it in brackets for you to fill in.</li>
+          <li><strong>Ask for JSON and get cleaner JSON.</strong> Commands that ask only for JSON are better at keeping numbers as numbers. If the answer came with a warning, Slash keeps the warning next to the JSON.</li>
+          <li><strong>Slash Cloud dictation gets ready while you talk.</strong> Slash wakes the server when you start recording instead of when you stop, which can save a moment after a break.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Your Mac no longer acts as if Command is held after a paste.</strong> After Slash pasted text, a click could count as a Command-click until you pressed another key. Over Screen Sharing, the Mac could look frozen.</li>
+          <li><strong>Dictation cleans up more broken words.</strong> “The choc- chocolate cake” is more likely to come out as “the chocolate cake”. A name from My Words has to sound like what you said, and quoted phrases such as “new line” stay as words.</li>
+          <li><strong>Late edits to a replaced file are kept.</strong> If another app still has a library file open when Slash replaces or removes it, changes saved there go into a conflicted copy, even after a restart. Deleting the item permanently on this Mac also discards those late edits.</li>
+          <li><strong>Resizing a picture to Medium keeps its caption.</strong> Captions that end in dimensions, such as “300x200”, are no longer mistaken for the picture’s size.</li>
+          <li><strong>Slash Bar search shows only the shortcuts you can use.</strong> Navigate and Open appear when there’s a result to open, and the misleading Backspace hint is gone.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.4.3/Slash-2.4.3.dmg" length="38996387" type="application/octet-stream" sparkle:edSignature="mV5bE1mA/eozzWF6cUFb8BPyDXz5uBT/hOBSOFZaq1GkfknSfGTDzLV0fErdc3oazX992uYuEfXStoCo5bHhDg==" />
+    </item>
   </channel>
 </rss>
