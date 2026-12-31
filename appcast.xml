@@ -5504,5 +5504,38 @@
           </ul>]]></description>
       <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.4.4/Slash-2.4.4.dmg" length="38999534" type="application/octet-stream" sparkle:edSignature="TSu0E1IWWSANMAlHjbmsLjo8Zy4Fnlk8MxGjt+nauKleVN2kwibpJGlYdqk4Q+/SJYonAeb/rjLRl/n4abAMCw==" />
     </item>
+    <item>
+      <title>Version 2.4.5</title>
+      <link>https://github.com/chooplabs/slash-releases/releases/tag/v2.4.5</link>
+      <sparkle:version>195</sparkle:version>
+      <sparkle:shortVersionString>2.4.5</sparkle:shortVersionString>
+      <description><![CDATA[<style>
+  body { font: -apple-system-body, 13px -apple-system, system-ui, sans-serif; color: #1d1d1f;
+         margin: 0; padding: 4px 2px; line-height: 1.45; }
+  h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #6e6e73;
+       margin: 14px 0 6px; }
+  h4:first-child { margin-top: 2px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  code { font: 11.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+         background: rgba(0,0,0,.06); padding: 1px 4px; border-radius: 4px; }
+  a { color: #6c4cf1; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    h4 { color: #98989d; }
+    code { background: rgba(255,255,255,.10); }
+    a { color: #a58cff; }
+  }
+</style>
+<h4>Improvements</h4>
+          <ul>
+          <li><strong>Explore Slash is easier to scan and jump from.</strong> The window now matches the Library's dark sidebar with category counts and quick links to Getting started and Keyboard shortcuts, and lists features in compact rows with live shortcut badges and direct action buttons.</li>
+          </ul>
+          <h4>Fixes</h4>
+          <ul>
+          <li><strong>Cleaner spacing and sizing across the Library and Slash Bar.</strong> Tightens badge and shortcut spacing in the Library's Slash Bar field, Slash Bar rows, and Import sheet, and removes the hard-coded year from About Slash.</li>
+          </ul>]]></description>
+      <enclosure url="https://github.com/chooplabs/slash-releases/releases/download/v2.4.5/Slash-2.4.5.dmg" length="38981364" type="application/octet-stream" sparkle:edSignature="Tngseer6Vai605xK6UnZhWEZXF7j7m/U8tHH0oNKCT2xxMQu2iBRZwHZW69vMxSxh6NuFoCEEgvK7E5SzQt+Aw==" />
+    </item>
   </channel>
 </rss>
